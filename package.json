@@ -106,7 +106,7 @@
     "@next/swc-win32-x64-msvc": "16.4.2"
   },
   "resolutions": {
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.1",
     "fflate": "^0.8.3",
     "tmp": "^0.2.6",
     "baseline-browser-mapping": "^2.11.30"
